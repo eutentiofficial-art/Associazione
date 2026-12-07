@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Associazione - Un punto di riferimento concreto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <!-- HERO -->
+    <header class="bg-gradient-to-br from-blue-900 to-blue-700 text-white py-24 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6 max-w-4xl mx-auto leading-tight">
+            Un punto di riferimento concreto per i tuoi diritti e i tuoi servizi
+        </h1>
+        <p class="text-xl md:text-2xl mb-10 text-blue-100 max-w-3xl mx-auto">
+            Avvocati, medici, assistenti sociali, mediatori, agenti, formatori e operatori al tuo fianco per orientarti, velocizzare pratiche e ottenere condizioni migliori.
+        </p>
+        <a href="#modulo" class="inline-block bg-white text-blue-900 font-semibold px-8 py-4 rounded-lg hover:bg-blue-50 transition text-lg">
+            Richiedi assistenza
+        </a>
+    </header>
+
+    <!-- COME FUNZIONA -->
+    <section class="max-w-5xl mx-auto px-6 py-20">
+        <h2 class="text-3xl font-bold text-center mb-12">Come funziona</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow p-8 text-center">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-blue-900 text-white flex items-center justify-center text-xl font-bold">1</div>
+                <h3 class="text-xl font-semibold mb-2">Compili il modulo</h3>
+                <p class="text-gray-600">Ci racconti la tua necessità: una diffida, una pratica, una bolletta, un'installazione.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow p-8 text-center">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-blue-900 text-white flex items-center justify-center text-xl font-bold">2</div>
+                <h3 class="text-xl font-semibold mb-2">Ti ricontattiamo</h3>
+                <p class="text-gray-600">Un professionista competente analizza la tua richiesta e ti contatta entro 48 ore.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow p-8 text-center">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-blue-900 text-white flex items-center justify-center text-xl font-bold">3</div>
+                <h3 class="text-xl font-semibold mb-2">Agiamo insieme</h3>
+                <p class="text-gray-600">Ti supportiamo operativamente o ti mettiamo in contatto con il professionista giusto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AREE DI INTERVENTO -->
+    <section class="bg-white py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Aree di intervento</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">⚖️</div>
+                    <p class="font-medium">Legale e diffide</p>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">🏥</div>
+                    <p class="font-medium">Salute e assistenza</p>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">🏠</div>
+                    <p class="font-medium">Casa e utenze</p>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">🤝</div>
+                    <p class="font-medium">Mediazione e credito</p>
+                </div>
+                <div class="bg-gray-50 rounded-xl p-6 text-center shadow-sm hover:shadow-md transition">
+                    <div class="text-4xl mb-3">🎓</div>
+                    <p class="font-medium">Formazione</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODULO -->
+    <section id="modulo" class="max-w-3xl mx-auto px-6 py-20">
+        <h2 class="text-3xl font-bold text-center mb-4">Richiedi assistenza</h2>
+        <p class="text-center text-gray-600 mb-10">Compila il modulo: ti ricontatteremo entro 48 ore.</p>
+
+        <div id="messaggio" class="hidden mb-6 p-4 rounded-lg text-center"></div>
+
+        <form id="richiestaForm" class="bg-white rounded-xl shadow p-8 space-y-5">
+            <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                    <label for="nome" class="block text-sm font-medium mb-1">Nome e cognome *</label>
+                    <input type="text" id="nome" name="nome" required class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none" />
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium mb-1">Email *</label>
+                    <input type="email" id="email" name="email" required class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none" />
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div>
+                    <label for="telefono" class="block text-sm font-medium mb-1">Telefono</label>
+                    <input type="tel" id="telefono" name="telefono" class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none" />
+                </div>
+                <div>
+                    <label for="categoria" class="block text-sm font-medium mb-1">Categoria *</label>
+                    <select id="categoria" name="categoria" required class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                        <option value="">Seleziona...</option>
+                        <option value="legale">Legale / Diffida</option>
+                        <option value="salute">Salute / Assistenza</option>
+                        <option value="casa">Casa / Utenze</option>
+                        <option value="credito">Mediazione / Credito</option>
+                        <option value="formazione">Formazione</option>
+                        <option value="altro">Altro</option>
+                    </select>
+                </div>
+            </div>
+            <div>
+                <label for="descrizione" class="block text-sm font-medium mb-1">Descrizione della richiesta *</label>
+                <textarea id="descrizione" name="descrizione" rows="5" required class="w-full border rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500 focus:outline-none" placeholder="Descrivi brevemente la tua situazione..."></textarea>
+            </div>
+            <div class="flex items-start gap-3">
+                <input type="checkbox" id="privacy" required class="mt-1" />
+                <label for="privacy" class="text-sm text-gray-600">Acconsento al trattamento dei dati secondo la Privacy Policy.</label>
+            </div>
+            <button type="submit" id="submitBtn" class="w-full bg-blue-900 text-white font-semibold py-4 rounded-lg hover:bg-blue-800 transition disabled:opacity-50">
+                Invia richiesta
+            </button>
+        </form>
+    </section>
+
+    <!-- AGGREGAZIONE -->
+    <section class="bg-blue-900 text-white py-20">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">Unisciti al gruppo</h2>
+            <p class="text-blue-100 mb-8">
+                Stiamo raccogliendo adesioni per negoziare collettivamente offerte luce, gas, installazioni clima e fotovoltaico. Più siamo, migliori sono le condizioni.
+            </p>
+            <a href="#modulo" class="inline-block bg-white text-blue-900 font-semibold px-8 py-4 rounded-lg hover:bg-blue-50 transition">
+                Voglio essere contattato
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm">
+        <p>© 2026 Associazione — Tutti i diritti riservati</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
