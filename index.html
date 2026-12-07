@@ -4,16 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#1e3a8a" />
-<title>Studio Legale [Nome] – Primo contatto gratuito</title>
+<title>Associazione [Nome] – Al fianco dei cittadini</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <style>
   html { scroll-behavior: smooth; }
   .page { display: none; }
   .page.active { display: block; }
   .gradient-hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%); }
-  /* touch target minimi */
   input, select, textarea, button { min-height: 44px; }
-  /* nasconde scroll orizzontale accidentale su mobile */
   body { overflow-x: hidden; }
 </style>
 </head>
@@ -23,338 +21,333 @@
 <header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
     <a href="#" onclick="showPage('home');return false;" class="font-bold text-base sm:text-lg text-blue-900 truncate">
-      Studio Legale <span class="text-blue-600">[Nome]</span>
+      Associazione <span class="text-blue-600">[Nome]</span>
     </a>
-
-    <!-- Desktop nav -->
     <nav class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
       <a href="#" onclick="showPage('home');return false;" class="hover:text-blue-700">Home</a>
-      <a href="#settori" class="hover:text-blue-700">Settori</a>
-      <a href="#iniziative" class="hover:text-blue-700">Iniziative</a>
-      <a href="#formazione" class="hover:text-blue-700">Formazione</a>
+      <a href="#" onclick="showPage('iniziative');return false;" class="hover:text-blue-700">Iniziative</a>
     </nav>
-
-    <!-- Desktop CTA -->
-    <a href="#settori" class="hidden md:inline-block bg-blue-700 hover:bg-blue-800 text-white text-sm px-5 py-2.5 rounded-full font-semibold">
-      Primo contatto
-    </a>
-
-    <!-- Mobile hamburger -->
     <button onclick="toggleMenu()" class="md:hidden p-2 -mr-2 text-slate-700" aria-label="Apri menu">
       <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
       </svg>
     </button>
   </div>
-
-  <!-- Mobile menu -->
   <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-2">
     <a href="#" onclick="showPage('home');toggleMenu();return false;" class="block py-2 text-slate-700 font-medium">Home</a>
-    <a href="#settori" onclick="toggleMenu()" class="block py-2 text-slate-700 font-medium">Settori</a>
-    <a href="#iniziative" onclick="toggleMenu()" class="block py-2 text-slate-700 font-medium">Iniziative</a>
-    <a href="#formazione" onclick="toggleMenu()" class="block py-2 text-slate-700 font-medium">Formazione</a>
-    <a href="#settori" onclick="toggleMenu()" class="block mt-2 bg-blue-700 text-white text-center py-2.5 rounded-full font-semibold">Primo contatto</a>
+    <a href="#" onclick="showPage('iniziative');toggleMenu();return false;" class="block py-2 text-slate-700 font-medium">Iniziative</a>
   </div>
 </header>
 
 <!-- ============ PAGINA HOME ============ -->
 <main id="page-home" class="page active pt-16">
 
-  <!-- HERO -->
-  <section class="gradient-hero text-white py-16 sm:py-20 md:py-24 px-4 sm:px-6">
-    <div class="max-w-5xl mx-auto text-center">
-      <span class="inline-block bg-blue-500/20 border border-blue-400/30 rounded-full px-3 sm:px-4 py-1 text-[11px] sm:text-xs font-semibold uppercase tracking-wider mb-5 sm:mb-6">
-        Studio legale · Primo contatto gratuito
-      </span>
-      <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 sm:mb-6">
-        Il tuo problema legale,<br class="hidden sm:block"/> chiarito prima di tutto.
-      </h1>
-      <p class="text-base sm:text-lg md:text-xl text-blue-100 max-w-3xl mx-auto mb-8 sm:mb-10">
-        Scegli il settore che ti riguarda, indica l'argomento e raccontaci il tuo caso.
-        Ti ricontattiamo entro 48h lavorative per fissare un appuntamento in studio.
-        <strong>Il primo contatto è gratuito.</strong>
-      </p>
-      <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-        <a href="#settori" class="bg-white text-blue-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold hover:bg-blue-50 transition shadow-lg text-sm sm:text-base">
-          Scegli il tuo settore
-        </a>
-        <a href="#iniziative" class="border border-white/40 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold hover:bg-white/10 transition text-sm sm:text-base">
-          Iniziative collettive
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- COME FUNZIONA -->
-  <section class="py-12 sm:py-16 px-4 sm:px-6 bg-white">
-    <div class="max-w-6xl mx-auto">
-      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center mb-8 sm:mb-12">Come funziona</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="text-center">
-          <div class="w-12 h-12 bg-blue-100 text-blue-800 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3">1</div>
-          <h3 class="font-bold mb-1 text-sm">Scegli il settore</h3>
-          <p class="text-xs text-slate-600">Individua l'area che riguarda il tuo caso.</p>
-        </div>
-        <div class="text-center">
-          <div class="w-12 h-12 bg-blue-100 text-blue-800 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3">2</div>
-          <h3 class="font-bold mb-1 text-sm">Indica l'argomento</h3>
-          <p class="text-xs text-slate-600">Seleziona l'azione specifica dalla tendina.</p>
-        </div>
-        <div class="text-center">
-          <div class="w-12 h-12 bg-blue-100 text-blue-800 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3">3</div>
-          <h3 class="font-bold mb-1 text-sm">Raccontaci il caso</h3>
-          <p class="text-xs text-slate-600">Compila i tuoi dati e una breve descrizione.</p>
-        </div>
-        <div class="text-center">
-          <div class="w-12 h-12 bg-blue-100 text-blue-800 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3">4</div>
-          <h3 class="font-bold mb-1 text-sm">Appuntamento</h3>
-          <p class="text-xs text-slate-600">Ti richiamiamo per fissare l'incontro in studio.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 10 SETTORI -->
-  <section id="settori" class="py-12 sm:py-20 px-4 sm:px-6 bg-slate-50">
-    <div class="max-w-7xl mx-auto">
-      <div class="text-center mb-8 sm:mb-12">
-        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900 mb-3">I nostri settori di intervento</h2>
-        <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto px-2">
-          Seleziona il settore che riguarda il tuo caso. All'interno troverai gli argomenti specifici e il modulo di primo contatto.
-        </p>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-
-        <button onclick="showPage('settore-malasanita')" class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">🏥</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Malasanità e responsabilità medica</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Errori medici, diagnosi tardive, cure negate, liste d'attesa.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button onclick="showPage('settore-famiglia')" class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">👨‍👩‍👧</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Famiglia e persone</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Separazioni, divorzi, affidamenti, successioni.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">🛡️</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Violenza di genere e tutela delle donne</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Stalking, maltrattamenti, Codice Rosso, ordini di protezione.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">🚗</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Incidenti e risarcimento danni</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Incidenti stradali, infortuni, offerte assicurative.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">🏠</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Casa, locazioni e condominio</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Sfratti, spese condominiali, infiltrazioni, contratti.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">💼</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Lavoro (lato lavoratore)</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Licenziamenti, demansionamento, crediti da lavoro.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">🛡️</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Assicurazioni e tutela del consumatore</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Polizze, sinistri negati, clausole vessatorie, banche.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">💸</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Sovraindebitamento e crisi da debiti</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Esdebitazione, accordi con creditori, pignoramenti.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">⚡</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Bollette, energia e fotovoltaico</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Bollette anomale, contratti non richiesti, fotovoltaico.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-        <button class="text-left bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition group">
-          <div class="text-3xl mb-3">🎓</div>
-          <h3 class="font-bold text-slate-900 mb-1 group-hover:text-blue-800 text-sm sm:text-base">Formazione, artigianato e inclusione</h3>
-          <p class="text-xs sm:text-sm text-slate-500">Corsi per disoccupati, soggetti fragili, sicurezza sul lavoro.</p>
-          <span class="inline-block mt-3 text-sm font-semibold text-blue-700 group-hover:underline">Apri settore →</span>
-        </button>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- INIZIATIVE COLLETTIVE -->
-  <section id="iniziative" class="py-12 sm:py-20 px-4 sm:px-6 bg-white">
-    <div class="max-w-7xl mx-auto">
-      <div class="text-center mb-8 sm:mb-12">
-        <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">Nuovo</span>
-        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900 mb-3">Iniziative collettive</h2>
-        <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
-          Unisciti ad altri cittadini e otteniamo insieme condizioni migliori. Quando si raggiunge la soglia, l'iniziativa parte.
-          <strong>Adesione senza impegno economico.</strong>
-        </p>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
-          <div class="h-28 sm:h-32 bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-4xl sm:text-5xl">❄️</div>
-          <div class="p-5 sm:p-6 flex flex-col flex-1">
-            <h3 class="font-bold text-slate-900 mb-1 text-sm sm:text-base">Climatizzatori – offerta gruppo</h3>
-            <p class="text-xs sm:text-sm text-slate-500 mb-4 flex-1">Rivenditore convenzionato: prezzo dedicato al raggiungimento di 30 adesioni.</p>
-            <div class="mb-2 flex justify-between text-xs font-semibold text-slate-600">
-              <span>Adesioni</span><span>17 / 30</span>
-            </div>
-            <div class="w-full bg-slate-200 rounded-full h-2 mb-4">
-              <div class="bg-blue-600 h-2 rounded-full" style="width:57%"></div>
-            </div>
-            <button class="w-full bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold py-2.5 rounded-lg">
-              Adesione all'iniziativa
-            </button>
-          </div>
-        </div>
-
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
-          <div class="h-28 sm:h-32 bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center text-4xl sm:text-5xl">💡</div>
-          <div class="p-5 sm:p-6 flex flex-col flex-1">
-            <h3 class="font-bold text-slate-900 mb-1 text-sm sm:text-base">Bolletta luce e gas – tariffa di gruppo</h3>
-            <p class="text-xs sm:text-sm text-slate-500 mb-4 flex-1">Raccolta 100 richieste per negoziare una tariffa dedicata con un fornitore.</p>
-            <div class="mb-2 flex justify-between text-xs font-semibold text-slate-600">
-              <span>Adesioni</span><span>64 / 100</span>
-            </div>
-            <div class="w-full bg-slate-200 rounded-full h-2 mb-4">
-              <div class="bg-amber-500 h-2 rounded-full" style="width:64%"></div>
-            </div>
-            <button class="w-full bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold py-2.5 rounded-lg">
-              Adesione all'iniziativa
-            </button>
-          </div>
-        </div>
-
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col opacity-70">
-          <div class="h-28 sm:h-32 bg-gradient-to-br from-slate-400 to-slate-600 flex items-center justify-center text-4xl sm:text-5xl">☀️</div>
-          <div class="p-5 sm:p-6 flex flex-col flex-1">
-            <h3 class="font-bold text-slate-900 mb-1 text-sm sm:text-base">Fotovoltaico – gruppo d'acquisto</h3>
-            <p class="text-xs sm:text-sm text-slate-500 mb-4 flex-1">Iniziativa in preparazione. Iscriviti per essere avvisato all'apertura.</p>
-            <button class="w-full border border-slate-300 text-slate-500 text-sm font-semibold py-2.5 rounded-lg">
-              Avvisami
-            </button>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- FORMAZIONE -->
-  <section id="formazione" class="py-12 sm:py-20 px-4 sm:px-6 bg-slate-100">
+  <section class="gradient-hero text-white py-14 sm:py-20 px-4 sm:px-6">
     <div class="max-w-4xl mx-auto text-center">
-      <div class="text-5xl mb-4">🎓</div>
-      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-3">Formazione e inclusione</h2>
-      <p class="text-sm sm:text-base text-slate-600 mb-6 max-w-2xl mx-auto">
-        Corsi di artigianato per disoccupati, percorsi per soggetti fragili, sicurezza sul lavoro, educazione finanziaria.
-        Scopri i percorsi attivi e iscriviti.
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight mb-4">
+        Al fianco dei cittadini.
+      </h1>
+      <p class="text-base sm:text-lg text-blue-100 max-w-2xl mx-auto mb-8">
+        Scegli il settore che ti riguarda e raccontaci il tuo caso.
+        Ti ricontattiamo per fissare un appuntamento.
       </p>
-      <button class="bg-slate-900 hover:bg-slate-800 text-white px-6 sm:px-8 py-3 rounded-full font-semibold text-sm sm:text-base">
-        Scopri i corsi
-      </button>
+      <a href="#settori" class="inline-block bg-white text-blue-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold hover:bg-blue-50 transition shadow-lg text-sm sm:text-base">
+        Scegli il tuo settore
+      </a>
+    </div>
+  </section>
+
+  <section id="settori" class="py-10 sm:py-16 px-4 sm:px-6 bg-slate-50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 text-center mb-8">I settori di intervento</h2>
+      <div class="space-y-3 sm:space-y-4">
+
+        <button onclick="showPage('settore-1')" class="w-full text-left bg-white rounded-xl p-4 sm:p-5 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition flex items-center gap-4">
+          <div class="text-3xl flex-shrink-0">🏥</div>
+          <div class="flex-1 min-w-0">
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base">Malasanità e responsabilità medica</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Risarcimento errori medici, superamento dei tempi massimi di attesa.</p>
+          </div>
+          <div class="text-blue-600 flex-shrink-0">→</div>
+        </button>
+
+        <button onclick="showPage('settore-2')" class="w-full text-left bg-white rounded-xl p-4 sm:p-5 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition flex items-center gap-4">
+          <div class="text-3xl flex-shrink-0">🚗</div>
+          <div class="flex-1 min-w-0">
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base">Incidenti stradali e risarcimento danni</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Incidenti stradali, infortuni.</p>
+          </div>
+          <div class="text-blue-600 flex-shrink-0">→</div>
+        </button>
+
+        <button onclick="showPage('settore-3')" class="w-full text-left bg-white rounded-xl p-4 sm:p-5 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition flex items-center gap-4">
+          <div class="text-3xl flex-shrink-0">💳</div>
+          <div class="flex-1 min-w-0">
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base">Mutuo, credito e finanziamenti</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Verifica TAEG, mutui, prestiti, cessione del quinto, commissioni bancarie.</p>
+          </div>
+          <div class="text-blue-600 flex-shrink-0">→</div>
+        </button>
+
+        <button onclick="showPage('settore-4')" class="w-full text-left bg-white rounded-xl p-4 sm:p-5 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition flex items-center gap-4">
+          <div class="text-3xl flex-shrink-0">💸</div>
+          <div class="flex-1 min-w-0">
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base">Sovraindebitamento e crisi da debiti</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Esdebitazione, accordi creditori.</p>
+          </div>
+          <div class="text-blue-600 flex-shrink-0">→</div>
+        </button>
+
+        <button onclick="showPage('settore-5')" class="w-full text-left bg-white rounded-xl p-4 sm:p-5 shadow-sm border border-slate-200 hover:shadow-md hover:border-blue-300 transition flex items-center gap-4">
+          <div class="text-3xl flex-shrink-0">👨‍👩‍👧</div>
+          <div class="flex-1 min-w-0">
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base">Famiglia e persone</h3>
+            <p class="text-xs sm:text-sm text-slate-500">Separazioni, divorzi, affidamenti, successioni, violenza di genere.</p>
+          </div>
+          <div class="text-blue-600 flex-shrink-0">→</div>
+        </button>
+
+      </div>
+
+      <div class="mt-8 text-center">
+        <button onclick="showPage('iniziative')" class="inline-block bg-slate-900 hover:bg-slate-800 text-white px-6 py-3 rounded-full font-semibold text-sm">
+          🤝 Vedi le iniziative collettive →
+        </button>
+      </div>
     </div>
   </section>
 
 </main>
 
-<!-- ============ PAGINA SETTORE: MALASANITÀ ============ -->
-<main id="page-settore-malasanita" class="page pt-16">
-  <section class="bg-slate-900 text-white py-12 sm:py-16 px-4 sm:px-6">
-    <div class="max-w-5xl mx-auto">
+<!-- ============ PAGINA SETTORE 1: MALASANITÀ ============ -->
+<main id="page-settore-1" class="page pt-16">
+  <section class="bg-slate-900 text-white py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
       <button onclick="showPage('home')" class="text-blue-300 hover:text-white text-sm mb-4">← Torna alla home</button>
-      <div class="text-4xl sm:text-5xl mb-4">🏥</div>
-      <h1 class="text-2xl sm:text-3xl md:text-5xl font-extrabold mb-4">Malasanità e responsabilità medica</h1>
-      <p class="text-base sm:text-lg text-slate-300 max-w-3xl">
-        Quando una cura non arriva, arriva tardi o causa un danno, il cittadino ha diritti precisi.
-        Lo studio valuta il caso, verifica le responsabilità e attiva il percorso corretto: diffida, risarcimento, accesso agli atti.
-      </p>
+      <div class="text-4xl mb-3">🏥</div>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-3">Malasanità e responsabilità medica</h1>
+      <p class="text-sm sm:text-base text-slate-300">Risarcimento errori medici, superamento dei tempi massimi di attesa.</p>
     </div>
   </section>
 
-  <section class="py-12 sm:py-16 px-4 sm:px-6 bg-white">
-    <div class="max-w-5xl mx-auto">
-      <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-4 sm:mb-6">Qual è il tuo caso?</h2>
-      <p class="text-sm sm:text-base text-slate-600 mb-6 sm:mb-8">Seleziona l'argomento che ti riguarda: il modulo si aprirà con l'oggetto già impostato.</p>
+  <section class="py-10 sm:py-14 px-4 sm:px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-4">Qual è il tuo caso?</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-
-        <button onclick="openForm('malasanita', 'Errore medico / diagnosi tardiva')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
-          <div class="font-semibold text-slate-900 text-sm sm:text-base">Errore medico / diagnosi tardiva</div>
-          <div class="text-xs sm:text-sm text-slate-500">Valutazione di responsabilità e risarcimento.</div>
+        <button onclick="openForm('Malasanità e responsabilità medica', 'Risarcimento errori medici')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Risarcimento errori medici</div>
         </button>
 
-        <button onclick="openForm('malasanita', 'Responsabilità ospedaliera')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
-          <div class="font-semibold text-slate-900 text-sm sm:text-base">Responsabilità ospedaliera</div>
-          <div class="text-xs sm:text-sm text-slate-500">Danno da struttura sanitaria o personale dipendente.</div>
-        </button>
-
-        <button onclick="openForm('malasanita', 'Cure negate o ritardate')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
-          <div class="font-semibold text-slate-900 text-sm sm:text-base">Cure negate o ritardate</div>
-          <div class="text-xs sm:text-sm text-slate-500">Diffida all'ASL per prestazioni non erogate.</div>
-        </button>
-
-        <button onclick="openForm('malasanita', 'Liste d\'attesa oltre i termini di legge')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
-          <div class="font-semibold text-slate-900 text-sm sm:text-base">Liste d'attesa oltre i termini</div>
-          <div class="text-xs sm:text-sm text-slate-500">Diffida per tempi di attesa non rispettati.</div>
-        </button>
-
-        <button onclick="openForm('malasanita', 'Accesso alla cartella clinica')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
-          <div class="font-semibold text-slate-900 text-sm sm:text-base">Accesso alla cartella clinica</div>
-          <div class="text-xs sm:text-sm text-slate-500">Richiesta formale di accesso agli atti sanitari.</div>
-        </button>
-
-        <button onclick="openForm('malasanita', 'Consenso informato non acquisito')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
-          <div class="font-semibold text-slate-900 text-sm sm:text-base">Consenso informato non acquisito</div>
-          <div class="text-xs sm:text-sm text-slate-500">Valutazione di responsabilità precontrattuale.</div>
-        </button>
-
-        <button onclick="openForm('malasanita', 'Danno da farmaci / terapie errate')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
-          <div class="font-semibold text-slate-900 text-sm sm:text-base">Danno da farmaci / terapie errate</div>
-          <div class="text-xs sm:text-sm text-slate-500">Analisi del nesso causale e del danno.</div>
-        </button>
-
-        <button onclick="openForm('malasanita', 'Altro (specificare nel modulo)')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
-          <div class="font-semibold text-slate-900 text-sm sm:text-base">Altro / non so</div>
-          <div class="text-xs sm:text-sm text-slate-500">Descrivi liberamente il tuo caso nel modulo.</div>
+        <button onclick="openForm('Malasanità e responsabilità medica', 'Superamento dei tempi massimi di attesa')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Superamento dei tempi massimi di attesa</div>
         </button>
 
       </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PAGINA SETTORE 2: INCIDENTI ============ -->
+<main id="page-settore-2" class="page pt-16">
+  <section class="bg-slate-900 text-white py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <button onclick="showPage('home')" class="text-blue-300 hover:text-white text-sm mb-4">← Torna alla home</button>
+      <div class="text-4xl mb-3">🚗</div>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-3">Incidenti stradali e risarcimento danni</h1>
+      <p class="text-sm sm:text-base text-slate-300">Incidenti stradali, infortuni.</p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14 px-4 sm:px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-4">Qual è il tuo caso?</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+        <button onclick="openForm('Incidenti stradali e risarcimento danni', 'Incidenti stradali')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Incidenti stradali</div>
+        </button>
+
+        <button onclick="openForm('Incidenti stradali e risarcimento danni', 'Infortuni')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Infortuni</div>
+        </button>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PAGINA SETTORE 3: MUTUO/CREDITO ============ -->
+<main id="page-settore-3" class="page pt-16">
+  <section class="bg-slate-900 text-white py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <button onclick="showPage('home')" class="text-blue-300 hover:text-white text-sm mb-4">← Torna alla home</button>
+      <div class="text-4xl mb-3">💳</div>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-3">Mutuo, credito e finanziamenti</h1>
+      <p class="text-sm sm:text-base text-slate-300">Verifica TAEG, mutui, prestiti, cessione del quinto, commissioni bancarie.</p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14 px-4 sm:px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-4">Qual è il tuo caso?</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+        <button onclick="openForm('Mutuo, credito e finanziamenti', 'Verifica TAEG')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Verifica TAEG</div>
+        </button>
+
+        <button onclick="openForm('Mutuo, credito e finanziamenti', 'Mutui')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Mutui</div>
+        </button>
+
+        <button onclick="openForm('Mutuo, credito e finanziamenti', 'Prestiti')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Prestiti</div>
+        </button>
+
+        <button onclick="openForm('Mutuo, credito e finanziamenti', 'Cessione del quinto')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Cessione del quinto</div>
+        </button>
+
+        <button onclick="openForm('Mutuo, credito e finanziamenti', 'Commissioni bancarie')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Commissioni bancarie</div>
+        </button>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PAGINA SETTORE 4: SOVRAINDEBITAMENTO ============ -->
+<main id="page-settore-4" class="page pt-16">
+  <section class="bg-slate-900 text-white py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <button onclick="showPage('home')" class="text-blue-300 hover:text-white text-sm mb-4">← Torna alla home</button>
+      <div class="text-4xl mb-3">💸</div>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-3">Sovraindebitamento e crisi da debiti</h1>
+      <p class="text-sm sm:text-base text-slate-300">Esdebitazione, accordi creditori.</p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14 px-4 sm:px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-4">Qual è il tuo caso?</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+        <button onclick="openForm('Sovraindebitamento e crisi da debiti', 'Esdebitazione')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Esdebitazione</div>
+        </button>
+
+        <button onclick="openForm('Sovraindebitamento e crisi da debiti', 'Accordi creditori')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Accordi creditori</div>
+        </button>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PAGINA SETTORE 5: FAMIGLIA ============ -->
+<main id="page-settore-5" class="page pt-16">
+  <section class="bg-slate-900 text-white py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <button onclick="showPage('home')" class="text-blue-300 hover:text-white text-sm mb-4">← Torna alla home</button>
+      <div class="text-4xl mb-3">👨‍👩‍👧</div>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-3">Famiglia e persone</h1>
+      <p class="text-sm sm:text-base text-slate-300">Separazioni, divorzi, affidamenti, successioni, violenza di genere.</p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14 px-4 sm:px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-lg sm:text-xl font-bold text-slate-900 mb-4">Qual è il tuo caso?</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+        <button onclick="openForm('Famiglia e persone', 'Separazioni')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Separazioni</div>
+        </button>
+
+        <button onclick="openForm('Famiglia e persone', 'Divorzi')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Divorzi</div>
+        </button>
+
+        <button onclick="openForm('Famiglia e persone', 'Affidamenti')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Affidamenti</div>
+        </button>
+
+        <button onclick="openForm('Famiglia e persone', 'Successioni')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Successioni</div>
+        </button>
+
+        <button onclick="openForm('Famiglia e persone', 'Violenza di genere')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition">
+          <div class="font-semibold text-slate-900 text-sm">Violenza di genere</div>
+        </button>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ PAGINA INIZIATIVE ============ -->
+<main id="page-iniziative" class="page pt-16">
+  <section class="bg-slate-900 text-white py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <button onclick="showPage('home')" class="text-blue-300 hover:text-white text-sm mb-4">← Torna alla home</button>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-3">Iniziative collettive</h1>
+      <p class="text-sm sm:text-base text-slate-300">Unisciti ad altri cittadini e otteniamo insieme condizioni migliori.</p>
+    </div>
+  </section>
+
+  <section class="py-10 sm:py-14 px-4 sm:px-6 bg-slate-50">
+    <div class="max-w-4xl mx-auto space-y-4">
+
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+        <div class="flex items-start gap-4">
+          <div class="text-3xl flex-shrink-0">❄️</div>
+          <div class="flex-1">
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base mb-1">Climatizzatori – offerta gruppo</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mb-3">Prezzo dedicato al raggiungimento di 30 adesioni.</p>
+            <div class="flex justify-between text-xs font-semibold text-slate-600 mb-1">
+              <span>Adesioni</span><span>17 / 30</span>
+            </div>
+            <div class="w-full bg-slate-200 rounded-full h-2">
+              <div class="bg-blue-600 h-2 rounded-full" style="width:57%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+        <div class="flex items-start gap-4">
+          <div class="text-3xl flex-shrink-0">💡</div>
+          <div class="flex-1">
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base mb-1">Bolletta luce e gas – tariffa di gruppo</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mb-3">Raccolta 100 richieste per negoziare una tariffa dedicata.</p>
+            <div class="flex justify-between text-xs font-semibold text-slate-600 mb-1">
+              <span>Adesioni</span><span>64 / 100</span>
+            </div>
+            <div class="w-full bg-slate-200 rounded-full h-2">
+              <div class="bg-amber-500 h-2 rounded-full" style="width:64%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 </main>
 
 <!-- ============ PAGINA FORM ============ -->
 <main id="page-form" class="page pt-16">
-  <section class="py-10 sm:py-16 px-4 sm:px-6 bg-slate-100 min-h-screen">
-    <div class="max-w-2xl mx-auto bg-white rounded-2xl sm:rounded-3xl shadow-lg p-5 sm:p-8 md:p-10">
+  <section class="py-8 sm:py-14 px-4 sm:px-6 bg-slate-100 min-h-screen">
+    <div class="max-w-xl mx-auto bg-white rounded-2xl shadow-lg p-5 sm:p-8">
 
       <button onclick="showPage('home')" class="text-sm text-slate-500 hover:text-blue-700 mb-5">← Indietro</button>
 
-      <h1 class="text-xl sm:text-2xl font-bold text-slate-900 mb-1">Primo contatto gratuito</h1>
-      <p class="text-xs sm:text-sm text-slate-500 mb-6 sm:mb-8">Ti ricontattiamo entro 48h lavorative per fissare l'appuntamento in studio.</p>
+      <h1 class="text-xl sm:text-2xl font-bold text-slate-900 mb-1">Richiesta di contatto</h1>
+      <p class="text-xs sm:text-sm text-slate-500 mb-6">Ti ricontattiamo per fissare un appuntamento.</p>
 
-      <form onsubmit="event.preventDefault(); alert('Demo: qui il form invierà i dati a Supabase.');">
+      <form onsubmit="event.preventDefault(); alert('Demo: qui il form invierà i dati.');">
 
         <div class="mb-4">
           <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Settore</label>
@@ -362,10 +355,8 @@
         </div>
 
         <div class="mb-4">
-          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Oggetto della richiesta *</label>
-          <select id="f-oggetto" required class="w-full border border-slate-300 rounded-lg px-4 py-3 bg-white text-sm focus:ring-2 focus:ring-blue-500 outline-none">
-            <option value="">Seleziona…</option>
-          </select>
+          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Oggetto *</label>
+          <input id="f-oggetto" readonly class="w-full bg-slate-100 border border-slate-200 rounded-lg px-4 py-3 text-slate-700 text-sm" />
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
@@ -386,28 +377,16 @@
 
         <div class="mb-4">
           <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Breve descrizione del caso *</label>
-          <textarea required rows="5" placeholder="Raccontaci in poche righe cosa è successo e cosa ti serve." class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
-        </div>
-
-        <div class="mb-4">
-          <label class="block text-xs font-semibold text-slate-500 uppercase mb-1">Allegati (facoltativi)</label>
-          <input type="file" multiple class="w-full text-sm text-slate-500 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-blue-50 file:text-blue-700 file:font-semibold hover:file:bg-blue-100" />
-          <p class="text-xs text-slate-400 mt-1">Es. referto, verbale, contratto, bolletta. Max 5 file, 10 MB ciascuno.</p>
-        </div>
-
-        <div class="mb-4">
-          <label class="flex items-center gap-2 text-sm text-slate-700">
-            <input type="checkbox" /> <span>Sono un caso urgente (richiesta prioritaria)</span>
-          </label>
+          <textarea required rows="5" class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-blue-500 outline-none"></textarea>
         </div>
 
         <label class="flex items-start gap-2 text-xs sm:text-sm text-slate-600 mb-6">
           <input type="checkbox" required class="mt-1" />
-          <span>Ho letto la <a href="#" class="underline text-blue-700">privacy policy</a> e acconsento al trattamento dei dati.</span>
+          <span>Ho letto la privacy policy e acconsento al trattamento dei dati.</span>
         </label>
 
         <button type="submit" class="w-full bg-blue-700 hover:bg-blue-800 text-white font-bold py-3.5 rounded-full text-sm sm:text-base">
-          Invia richiesta di contatto
+          Invia richiesta
         </button>
 
       </form>
@@ -416,9 +395,9 @@
 </main>
 
 <!-- ============ FOOTER ============ -->
-<footer class="bg-slate-900 text-slate-400 py-8 sm:py-10 px-4 sm:px-6">
+<footer class="bg-slate-900 text-slate-400 py-8 px-4 sm:px-6">
   <div class="max-w-6xl mx-auto text-center text-xs sm:text-sm">
-    © <span id="year"></span> Studio Legale [Nome] — P.IVA ... — Sede ...
+    © <span id="year"></span> Associazione [Nome]
   </div>
 </footer>
 
@@ -429,64 +408,16 @@ function toggleMenu() {
   document.getElementById('mobileMenu').classList.toggle('hidden');
 }
 
-const ARGOMENTI = {
-  malasanita: {
-    label: 'Malasanità e responsabilità medica',
-    oggetti: [
-      'Errore medico / diagnosi tardiva',
-      'Responsabilità ospedaliera',
-      'Responsabilità del medico di base',
-      'Cure negate o ritardate',
-      "Liste d'attesa oltre i termini di legge",
-      'Accesso alla cartella clinica',
-      'Consenso informato non acquisito',
-      'Infezioni ospedaliere',
-      'Danno da farmaci / terapie errate',
-      'Lesioni da parto',
-      'Altro (specificare nel modulo)'
-    ]
-  },
-  famiglia: {
-    label: 'Famiglia e persone',
-    oggetti: [
-      'Separazione consensuale',
-      'Separazione giudiziale',
-      'Divorzio congiunto',
-      'Divorzio giudiziale',
-      'Affidamento e mantenimento figli',
-      'Modifica condizioni separazione/divorzio',
-      'Unioni civili e coppie di fatto',
-      'Amministrazione di sostegno',
-      'Interdizione / inabilitazione',
-      'Successioni e divisioni ereditarie',
-      'Altro (specificare nel modulo)'
-    ]
-  }
-};
-
 function showPage(id) {
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   const target = document.getElementById('page-' + id);
   if (target) { target.classList.add('active'); window.scrollTo(0,0); }
-  // chiudi menu mobile
   document.getElementById('mobileMenu').classList.add('hidden');
 }
 
-function openForm(settoreKey, oggetto) {
-  const settore = ARGOMENTI[settoreKey];
-  document.getElementById('f-settore').value = settore ? settore.label : settoreKey;
-
-  const select = document.getElementById('f-oggetto');
-  select.innerHTML = '<option value="">Seleziona…</option>';
-  if (settore) {
-    settore.oggetti.forEach(o => {
-      const opt = document.createElement('option');
-      opt.value = o;
-      opt.textContent = o;
-      if (o === oggetto) opt.selected = true;
-      select.appendChild(opt);
-    });
-  }
+function openForm(settore, oggetto) {
+  document.getElementById('f-settore').value = settore;
+  document.getElementById('f-oggetto').value = oggetto;
   showPage('form');
 }
 </script>
